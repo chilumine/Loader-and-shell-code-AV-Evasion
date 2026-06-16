@@ -8,7 +8,11 @@ For educational purposes only!
 
 > Please dont upload on Virus Total or virus scanner sandbox machine in other platform 
 >
-Tested date "7 Apr 2026"
+Tested date "15 Apr 2026"
+
+## Info 
+
+I will update the loader and shellcode soon for my next research about behavior analysis 
 
 ## Requirements  
 
